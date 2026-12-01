@@ -5,7 +5,7 @@
 	"sideEffects": false,
 	"main": "src/extension.ts",
 	"devDependencies": {
-		"@girs/gjs": "^4.1.0",
+		"@girs/gjs": "^4.9.0",
 		"@girs/gnome-shell": "^50.0.4",
 		"oxlint": "^1.91.0",
 		"oxlint-tsgolint": "^7.0.2005",
